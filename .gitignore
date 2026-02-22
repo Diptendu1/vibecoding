@@ -1,3 +1,9 @@
+# ── Node / Frontend ──────────────────────────────────────────
+node_modules
+dist
+dist-ssr
+*.local
+
 # Logs
 logs
 *.log
@@ -7,12 +13,38 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ── Python / Backend ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
 
-# Editor directories and files
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables — NEVER commit secrets
+.env
+.env.*
+!.env.example
+
+# Flask / SQLAlchemy
+instance/
+*.db
+*.sqlite3
+
+# Flask-Migrate compiled files (keep migrations/ folder itself)
+backend/migrations/__pycache__/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Editor directories and files ─────────────────────────────
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -22,3 +54,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+Thumbs.db
